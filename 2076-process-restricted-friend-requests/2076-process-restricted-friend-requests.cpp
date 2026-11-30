@@ -16,6 +16,9 @@ public:
             int par1 = find(req[0]);
             int par2 = find(req[1]);
             int flg = 1; 
+            if(par1 == par2){
+                goto here;
+            }
             for(auto& r : restrictions){
                 int par3 = find(r[0]);
                 int par4 = find(r[1]);
@@ -24,6 +27,7 @@ public:
                     break;
                 } 
             }
+            here:
             if(flg){
                 update(par1, par2);
                 ans.push_back(1);
