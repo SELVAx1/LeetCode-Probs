@@ -1,16 +1,16 @@
 class Solution {
 public:
-    int find(map<int, int>& parent, int node){
+    int find(unordered_map<int, int>& parent, int node){
         if(parent[node] == node){
             return node;
         }
         return parent[node] = find(parent, parent[node]);
     }
-    void join(map<int, int>& parent, int lt, int rt){
+    void join(unordered_map<int, int>& parent, int lt, int rt){
         parent[find(parent, rt)] = find(parent, lt);
     }
     int minOperations(vector<int>& nums) {
-        map<int, int> parent;
+        unordered_map<int, int> parent;
         // int N = *max_element(nums.begin(), nums.end());
         // vector<int> parent(N+1);
         // iota(parent.begin(), parent.end(), 0);
