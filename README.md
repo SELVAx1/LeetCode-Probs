@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0480-sliding-window-median](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0480-sliding-window-median) |
 | [0740-delete-and-earn](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0740-delete-and-earn) |
 | [0767-reorganize-string](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0767-reorganize-string) |
+| [0791-custom-sort-string](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0791-custom-sort-string) |
 | [0840-magic-squares-in-grid](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0840-magic-squares-in-grid) |
 | [0992-subarrays-with-k-different-integers](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0992-subarrays-with-k-different-integers) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0767-reorganize-string) |
+| [0791-custom-sort-string](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0796-rotate-string) |
 | [0848-shifting-letters](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0856-score-of-parentheses) |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0658-find-k-closest-elements) |
 | [0767-reorganize-string](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0767-reorganize-string) |
+| [0791-custom-sort-string](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0791-custom-sort-string) |
 | [0881-boats-to-save-people](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0881-boats-to-save-people) |
 | [1202-smallest-string-with-swaps](https://github.com/SELVAx1/LeetCode-Probs/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/1331-rank-transform-of-an-array) |
