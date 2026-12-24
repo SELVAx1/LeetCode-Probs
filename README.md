@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0057-insert-interval) |
@@ -423,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0079-word-search) |
 | [0126-word-ladder-ii](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0126-word-ladder-ii) |
 | [0212-word-search-ii](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0212-word-search-ii) |
@@ -846,6 +848,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
