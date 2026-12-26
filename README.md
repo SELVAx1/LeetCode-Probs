@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
+| [3842-toggle-light-bulbs](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/3875-construct-uniform-parity-array-i) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
+| [3842-toggle-light-bulbs](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -471,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Greedy
 |  |
@@ -578,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3842-toggle-light-bulbs](https://github.com/SELVAx1/LeetCode-Probs/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Monotonic Stack
 |  |
