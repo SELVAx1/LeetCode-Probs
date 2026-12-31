@@ -1,15 +1,7 @@
 class Solution {
 public:
-    int findCenter(vector<vector<int>>& edges) {
-        unordered_set<int>myset;
-        for(auto vec:edges){
-            for(auto x:vec){
-                if(myset.find(x)!=myset.end()){
-                    return x;
-                }
-                myset.insert(x);
-            }
-        }
-        return 0;
+    int findCenter(vector<vector<int>>& e) {
+        int a = e[0][0], b = e[0][1], c = e[1][0], d = e[1][1];
+        return (a == c || a == d) ? a : b;
     }
 };
