@@ -634,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thirupathiselvaraj0506-git/LeetCode-Probs/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0374-guess-number-higher-or-lower) |
@@ -891,5 +892,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/SELVAx1/LeetCode-Probs/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
